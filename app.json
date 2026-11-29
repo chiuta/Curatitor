@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "curatitor",
   "name": "Curatitor",
-  "version": "2.3.3",
-  "updated": "2026-11-22",
+  "version": "2.4.0",
+  "updated": "2026-11-29",
   "description": "Curatitor: vezi ce metadate conțin fișierele tale (EXIF/GPS, XMP, IPTC, autor, software) și elimină-le local, fără re-codare. JPEG, PNG, WebP, GIF, SVG, PDF, Office/ODF, MP3, FLAC, MP4.",
   "egress": [],
   "permissions": [
@@ -13,8 +13,8 @@
     "Worker"
   ],
   "storageKeys": [],
-  "sizeBytes": 836129,
-  "sha256": "ac382082c32221bcc58d69b37254e7ca1ee00ce47a8bf08cd221a2247a243202",
+  "sizeBytes": 838614,
+  "sha256": "f0f1f8ef5a33e7f9215202b50e78c1e57c856dead3a9cffe039341f8f8324466",
   "csp": {
     "present": true,
     "directives": {

@@ -1,5 +1,10 @@
 # Jurnal de modificări — Curatitor
 
+## 2.4.0 — 2026-11-29
+
+- Raportul înainte/după (HTML) poartă acum, sus și jos, mențiunea că **nu dovedește autenticitatea fișierului** (compară doar metadatele înainte și după; curățarea nu anonimizează conținutul și nu spune cine a creat fișierul), în 8 limbi (cele neromâne, traduse asistat de AI). Raportul are CSP propriu (`default-src 'none'`, fără scripturi).
+- Test nou: `tests/report-html.test.mjs` (exemplul sintetic încorporat, nume ostil de fișier, implicit fără nume, mențiunea în 8 limbi, niciun element activ, 0 cereri de rețea). Comportamentul de curățare nu s-a schimbat.
+
 ## 2.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
