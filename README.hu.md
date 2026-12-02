@@ -72,7 +72,7 @@ A felület román, angol, francia, olasz, spanyol, portugál, magyar és német 
 
 ## Licenc
 
-MIT — lásd a tárhely gyökerében lévő `LICENSE` fájlt.
+Apache-2.0 — lásd a tárhely gyökerében lévő `LICENSE` fájlt.
 
 ## Előzmények
 

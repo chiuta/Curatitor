@@ -72,7 +72,7 @@ L'interfaccia esiste in rumeno, inglese, francese, italiano, spagnolo, portoghes
 
 ## Licenza
 
-MIT — vedi il file `LICENSE` nella radice del repository.
+Apache-2.0 — vedi il file `LICENSE` nella radice del repository.
 
 ## Storico
 

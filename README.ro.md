@@ -78,7 +78,7 @@ Interfața există în română, engleză, franceză, italiană, spaniolă, port
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE` din rădăcina depozitului.
+Apache-2.0 — vezi fișierul `LICENSE` din rădăcina depozitului.
 
 ## Istoric
 
