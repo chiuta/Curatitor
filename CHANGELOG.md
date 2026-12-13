@@ -1,5 +1,11 @@
 # Jurnal de modificări — Curatitor
 
+## 2.3.5 — 2026-12-13
+
+- **Reparat (aplicația nu pornea):** hash-ul scriptului principal lipsea din Content-Security-Policy după relicențiere, așa că browserul bloca tot codul aplicației; hash-urile au fost recalculate
+- **Confidențialitate, PDF:** metadatele imaginilor JPEG încorporate direct (flux `/DCTDecode`: EXIF cu GPS, XMP, IPTC, comentarii, alte segmente APPn, octeții de după EOI) rămâneau în fișierul „curățat” și nici nu erau listate; acum sunt listate și golite pe loc, cu aceeași lungime (datele de imagine, JFIF, profilul ICC și APP14 Adobe rămân neatinse). Imaginile încorporate cu filtre înlănțuite rămân neatinse (limită declarată în interfață)
+- test nou, fără browser: `tests/pdf-images.test.mjs`
+
 ## 2.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
