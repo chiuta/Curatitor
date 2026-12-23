@@ -13,8 +13,8 @@
     "Worker"
   ],
   "storageKeys": [],
-  "sizeBytes": 900550,
-  "sha256": "a4d2539609774717df47ef9f48658eba593c2ca50246b7cb59c265a8b1fcc540",
+  "sizeBytes": 900543,
+  "sha256": "ba7d0deb0905e8c2b65cb6888d11cfaf1647513ade3b3187c1765eb5d19d0ce1",
   "csp": {
     "present": true,
     "directives": {
