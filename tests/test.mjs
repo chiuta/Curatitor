@@ -113,7 +113,7 @@ await test('pornire: 0 erori, 0 violări CSP, 0 cereri de rețea, meta de versiu
 await test('hash-uri CSP pentru TOATE scripturile inline (recalculate independent) + kit check + pwa check', async () => {
   const html = fs.readFileSync(path.resolve(HERE, '../index.html'), 'utf8');
   const cr = require('crypto');
-  const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)].filter((m) => !/\bsrc=/.test(m[1]) && !/type="application\/json"/.test(m[1]));
+  const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)].filter((m) => !/\bsrc=/.test(m[1]) && !/type="application\/(?:ld\+)?json"/.test(m[1]));   // JSON și JSON-LD nu se execută: fără hash CSP
   assert(scripts.length >= 3, 'scripturi inline: ' + scripts.length);
   const csp = html.match(/http-equiv="Content-Security-Policy"\s+content="([^"]*)"/)[1]; const ss = csp.match(/script-src([^;]*)/)[1];
   for (const m of scripts) { const h = cr.createHash('sha256').update(m[2], 'utf8').digest('base64'); assert(ss.includes("'sha256-" + h + "'"), 'hash lipsă pentru script ' + (m[1] || 'fără atribute') + ' ' + m[2].slice(0, 40)); }
