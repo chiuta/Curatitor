@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "curatitor",
   "name": "Curatitor",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "updated": "2026-12-27",
   "description": "Vezi ce metadate ascund fișierele tale (EXIF/GPS, XMP, autor) și elimină-le local, fără re-codare: JPEG, PNG, PDF, Office, MP3, MP4. Fără încărcare pe server.",
   "egress": [],
@@ -13,8 +13,8 @@
     "Worker"
   ],
   "storageKeys": [],
-  "sizeBytes": 906982,
-  "sha256": "7bcd20a061523f2a47adc3e0abc772e0d1ed89b2416077d6ea868d1d02c165f9",
+  "sizeBytes": 913240,
+  "sha256": "dbf432b623478c2a4f1286ccfc7971aa1d9c6ef1489cd8b3498f1b78037d98c3",
   "csp": {
     "present": true,
     "directives": {
@@ -72,7 +72,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
